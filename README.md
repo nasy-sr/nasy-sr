@@ -1,3 +1,5 @@
+<div align="center">
+
 # Nasywa Salsabiila Romadhona
 
 **AI Engineer | Mobile App Developer | NLP Researcher**
@@ -11,6 +13,8 @@ Open to internships in AI, mobile development, data, and product, plus EdTech an
 [![ORCID](https://img.shields.io/badge/ORCID-Research-A6CE39?style=flat-square&logo=orcid&logoColor=white)](https://orcid.org/0009-0009-2624-5050)
 [![Email](https://img.shields.io/badge/Email-Contact-C3B1F2?style=flat-square&logo=gmail&logoColor=14204A)](mailto:nasywa.studi@gmail.com)
 [![Instagram](https://img.shields.io/badge/Instagram-mzhb.hi-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://www.instagram.com/mzhb.hi/)
+
+</div>
 
 ## Featured Projects
 
@@ -78,5 +82,6 @@ Open to internships in AI, mobile development, data, and product, plus EdTech an
 ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
 ![Google Colab](https://img.shields.io/badge/Google%20Colab-F9AB00?style=flat-square&logo=googlecolab&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
