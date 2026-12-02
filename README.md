@@ -52,7 +52,7 @@ Open to internships in AI, mobile development, data, and product, plus EdTech an
 
 | Project | Focus | Summary |
 | :--- | :--- | :--- |
-| Kotim JobConnect (code coming soon) | Mobile App | Android job platform app built with Java and Firebase by a team of 3 |
+| [Kotim JobConnect](https://github.com/nasy-sr/kotim-jobconnect) | Mobile App | Android job platform app built with Java and Firebase by a team of 3 | | Mobile App | Android job platform app built with Java and Firebase by a team of 3 |
 | [Cat-Fish Adventure AR 3D](https://github.com/nasy-sr/Cat-Fish-Advanture-AR-3D-Game) | Educational Game | Android 3D augmented reality and memory card game built with Unity and C# |
 | [AI Coursework](https://github.com/nasy-sr/artificial-intelligence-coursework-2024-genap) | ML & NLP | Heart disease prediction (91.67% accuracy, Naive Bayes), gender classification, and 20 Newsgroups NLP |
 | [Student Graduation Prediction](https://github.com/nasy-sr/Prediksi-Kelulusan-Mahasiswa-Menggunakan-Support-Vector-Machine-SVM-) | Educational Data Mining | Classification pipeline using Support Vector Machine |
