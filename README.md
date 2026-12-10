@@ -48,12 +48,19 @@ Open to internships in AI, mobile development, data, and product, plus EdTech an
 - **Result:** Macro F1 of **0.843** (Logistic Regression) and **0.831** (BiLSTM).
 - **My role:** Evaluation pipeline, statistical testing (McNemar and bootstrap CI), qualitative coding, and manuscript.
 
+### 5. [Fokus Rental Camera: Online Camera Rental System](https://github.com/rental-kamera-id/fokus-rental-camera)
+*Coursework, Strategic Planning & Systems Engineering (Kelompok 2 SI UNDA) | Full-Stack Web Developer*
+- *Problem:* Manual camera rental tracking leads to double bookings, unclear equipment availability, and slow payment or return verification.
+- *Solution:* A web-based rental management platform built with Laravel 11, Blade, MySQL, and Docker featuring an equipment catalog, booking calendar, payment processing, return tracking, and admin reporting.
+- *My role:* Co-developed the end-to-end architecture, database design, Docker environment setup, and core rental workflow modules.
+
 ## Other Selected Works
 
 | Project | Focus | Summary |
 | :--- | :--- | :--- |
 | [Kotim JobConnect](https://github.com/nasy-sr/kotim-jobconnect) | Mobile App | Android job platform app built with Java and Firebase by a team of 3 |
 | [Cat-Fish Adventure AR 3D](https://github.com/nasy-sr/Cat-Fish-Advanture-AR-3D-Game) | Educational Game | Android 3D augmented reality and memory card game built with Unity and C# |
+| [Fokus Rental Camera](https://github.com/rental-kamera-id/fokus-rental-camera) | Web App | Web-based online camera rental system built with Laravel 11, Blade, MySQL, and Docker for the Strategic Planning & Systems Engineering course |
 | [AI Coursework](https://github.com/nasy-sr/artificial-intelligence-coursework-2024-genap) | ML & NLP | Heart disease prediction (91.67% accuracy, Naive Bayes), gender classification, and 20 Newsgroups NLP |
 | [Student Graduation Prediction](https://github.com/nasy-sr/Prediksi-Kelulusan-Mahasiswa-Menggunakan-Support-Vector-Machine-SVM-) | Educational Data Mining | Classification pipeline using Support Vector Machine |
 | [Artificial Neural Networks](https://github.com/nasy-sr/Project-Tugas-Kelompok-Neural-Networks) | Deep Learning | Group project applying ANN end to end on four datasets |
