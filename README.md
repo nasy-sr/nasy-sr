@@ -61,6 +61,7 @@ Open to internships in AI, mobile development, data, and product, plus EdTech an
 | [Kotim JobConnect](https://github.com/nasy-sr/kotim-jobconnect) | Mobile App | Android job platform app built with Java and Firebase by a team of 3 |
 | [Cat-Fish Adventure AR 3D](https://github.com/nasy-sr/Cat-Fish-Advanture-AR-3D-Game) | Educational Game | Android 3D augmented reality and memory card game built with Unity and C# |
 | [Fokus Rental Camera](https://github.com/rental-kamera-id/fokus-rental-camera) | Web App | Web-based online camera rental system built with Laravel 11, Blade, MySQL, and Docker for the Strategic Planning & Systems Engineering course |
+| **[BEM UNDA Recruitment](https://github.com/nasy-sr/bem-unda-recruitment)** | Multi-step division selection form and password-isolated division portal for BEM UNDA (Kabinet KITA), built with Vanilla JS and Google Apps Script. | `JavaScript` · `HTML/CSS` · `Apps Script` |
 | [AI Coursework](https://github.com/nasy-sr/artificial-intelligence-coursework-2024-genap) | ML & NLP | Heart disease prediction (91.67% accuracy, Naive Bayes), gender classification, and 20 Newsgroups NLP |
 | [Student Graduation Prediction](https://github.com/nasy-sr/Prediksi-Kelulusan-Mahasiswa-Menggunakan-Support-Vector-Machine-SVM-) | Educational Data Mining | Classification pipeline using Support Vector Machine |
 | [Artificial Neural Networks](https://github.com/nasy-sr/Project-Tugas-Kelompok-Neural-Networks) | Deep Learning | Group project applying ANN end to end on four datasets |
