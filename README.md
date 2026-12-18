@@ -61,14 +61,14 @@ Open to internships in AI, mobile development, data, and product, plus EdTech an
 | [Test Rute UNDA RUNiversity](https://github.com/nasy-sr/test-rute-unda-runiversity) | Web App | Registration web app for the UNDA RUNiversity 7K test route event |
 | [UNDA Cup Flow](https://github.com/nasy-sr/undacupflow) | Web App | Financial tracking web app for UNDA Cup 2027 and UNDA RUNiversity |
 | [Mumtaz Bimbel Landing Page](https://github.com/KEBAB-SHIIII/mumtaz-bimbel-landing-page) | Web App | Landing page for Mumtaz Learning Center Sampit |
+| [BEM UNDA Recruitment](https://github.com/nasy-sr/bem-unda-recruitment) | Web App | Multi-step division selection form and password-isolated division portal for BEM UNDA (Kabinet KITA), built with Vanilla JS and Google Apps Script |
 | [Kotim JobConnect](https://github.com/nasy-sr/kotim-jobconnect) | Mobile App | Android job platform app built with Java and Firebase by a team of 3 |
 | [Cat-Fish Adventure AR 3D](https://github.com/nasy-sr/Cat-Fish-Advanture-AR-3D-Game) | Educational Game | Android 3D augmented reality and memory card game built with Unity and C# |
-| [BEM UNDA Recruitment](https://github.com/nasy-sr/bem-unda-recruitment) | Web App | Multi-step division selection form and password-isolated division portal for BEM UNDA (Kabinet KITA), built with Vanilla JS and Google Apps Script |
-| [AI Coursework](https://github.com/nasy-sr/artificial-intelligence-coursework-2024-genap) | ML & NLP | Heart disease prediction (91.67% accuracy, Naive Bayes), gender classification, and 20 Newsgroups NLP |
 | [Student Graduation Prediction](https://github.com/nasy-sr/Prediksi-Kelulusan-Mahasiswa-Menggunakan-Support-Vector-Machine-SVM-) | Educational Data Mining | Classification pipeline using Support Vector Machine |
 | [Artificial Neural Networks](https://github.com/nasy-sr/Project-Tugas-Kelompok-Neural-Networks) | Deep Learning | Group project applying ANN end to end on four datasets |
-| [Programming Languages Coursework](https://github.com/nasy-sr/programming-languages-coursework-2024-genap) | Java | Archive of Java programming language coursework and lab exercises |
-| [Application Development Coursework](https://github.com/nasy-sr/application-development-programming-2025-ganjil) | C++ | Archive of C++ application development programming coursework |
+| [AI Coursework](https://github.com/nasy-sr/artificial-intelligence-coursework-2024-genap) | Coursework (ML & NLP) | Archive of AI coursework projects, including heart disease prediction (91.67% accuracy, Naive Bayes), gender classification, and 20 Newsgroups NLP |
+| [Programming Languages Coursework](https://github.com/nasy-sr/programming-languages-coursework-2024-genap) | Coursework (Java) | Archive of Java programming language coursework and lab exercises |
+| [Application Development Coursework](https://github.com/nasy-sr/application-development-programming-2025-ganjil) | Coursework (C++) | Archive of C++ application development programming coursework |
 
 ## Tech Stack
 
