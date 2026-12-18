@@ -57,13 +57,18 @@ Open to internships in AI, mobile development, data, and product, plus EdTech an
 ## Other Selected Works
 
 | Project | Focus | Summary |
-| :--- | :--- | :--- |
+| ----- | ----- | ----- |
+| [Test Rute UNDA RUNiversity](https://github.com/nasy-sr/test-rute-unda-runiversity) | Web App | Registration web app for the UNDA RUNiversity 7K test route event |
+| [UNDA Cup Flow](https://github.com/nasy-sr/undacupflow) | Web App | Financial tracking web app for UNDA Cup 2027 and UNDA RUNiversity |
+| [Mumtaz Bimbel Landing Page](https://github.com/KEBAB-SHIIII/mumtaz-bimbel-landing-page) | Web App | Landing page for Mumtaz Learning Center Sampit |
 | [Kotim JobConnect](https://github.com/nasy-sr/kotim-jobconnect) | Mobile App | Android job platform app built with Java and Firebase by a team of 3 |
 | [Cat-Fish Adventure AR 3D](https://github.com/nasy-sr/Cat-Fish-Advanture-AR-3D-Game) | Educational Game | Android 3D augmented reality and memory card game built with Unity and C# |
 | [BEM UNDA Recruitment](https://github.com/nasy-sr/bem-unda-recruitment) | Web App | Multi-step division selection form and password-isolated division portal for BEM UNDA (Kabinet KITA), built with Vanilla JS and Google Apps Script |
 | [AI Coursework](https://github.com/nasy-sr/artificial-intelligence-coursework-2024-genap) | ML & NLP | Heart disease prediction (91.67% accuracy, Naive Bayes), gender classification, and 20 Newsgroups NLP |
 | [Student Graduation Prediction](https://github.com/nasy-sr/Prediksi-Kelulusan-Mahasiswa-Menggunakan-Support-Vector-Machine-SVM-) | Educational Data Mining | Classification pipeline using Support Vector Machine |
 | [Artificial Neural Networks](https://github.com/nasy-sr/Project-Tugas-Kelompok-Neural-Networks) | Deep Learning | Group project applying ANN end to end on four datasets |
+| [Programming Languages Coursework](https://github.com/nasy-sr/programming-languages-coursework-2024-genap) | Java | Archive of Java programming language coursework and lab exercises |
+| [Application Development Coursework](https://github.com/nasy-sr/application-development-programming-2025-ganjil) | C++ | Archive of C++ application development programming coursework |
 
 ## Tech Stack
 
@@ -76,19 +81,26 @@ Open to internships in AI, mobile development, data, and product, plus EdTech an
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
 ![LightGBM](https://img.shields.io/badge/LightGBM-02569B?style=flat-square)
 
+**Web Development & Backend**<br>
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white)
+![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+
 **Mobile & Game Development**<br>
 ![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
 ![Firebase](https://img.shields.io/badge/Firebase-DD2C00?style=flat-square&logo=firebase&logoColor=white)
 ![Unity](https://img.shields.io/badge/Unity-100000?style=flat-square&logo=unity&logoColor=white)
 ![C#](https://img.shields.io/badge/C%23-239120?style=flat-square)
+![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=c%2B%2B&logoColor=white)
 
-**Data, Backend & Tools**<br>
+**Data & Tools**<br>
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
 ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
 ![Google Colab](https://img.shields.io/badge/Google%20Colab-F9AB00?style=flat-square&logo=googlecolab&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-
